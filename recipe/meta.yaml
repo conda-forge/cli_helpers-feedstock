@@ -1,6 +1,6 @@
 {% set name = "cli_helpers" %}
-{% set version = "2.15.3" %}
-{% set sha256 = "fde47d1495e49897acd3e084d93600dba5885a79073b89ead14c40d28c610c19" %}
+{% set version = "2.15.7" %}
+{% set sha256 = "bd86ef652b370c5b994f5c037f7bb69d96f1115cdb4e951e9290d67b8b203ff7" %}
 
 package:
   name: {{ name|lower }}
